@@ -412,184 +412,185 @@
     align-items: center;
     justify-content: center;
     z-index: 100;
-    padding: 12px; 
-}
-  
-.xp-modal-backdrop.active {
-display: flex;
-}
-  
-.xp-dialog {
-background: #ece9d8;
-border: 3px solid #0054e3;
-border-radius: 8px 8px 4px 4px;
-width: 100%;
-max-width: 390px;
-box-shadow: 0 12px 30px rgba(0, 0, 0, 0.38);
-overflow: hidden;
-animation: popIn 0.15s ease-out;
-}
-  
-@keyframes popIn {
-from { transform: scale(0.94); opacity: 0.5; }
-to { transform: scale(1); opacity: 1; }
-}
-  
-.xp-dialog-body {
-padding: 14px;
-color: #222;
-font-size: 12px;
-}
-  
-.xp-scroll-list {
-max-height: 290px;
-overflow-y: auto;
-background: #fff;
-border: 1px solid #7f9db9;
-padding: 6px;
-margin: 8px 0 12px;
-display: flex;
-flex-direction: column;
-gap: 5px;
-}
-  
-.ach-item {
-display: flex;
-align-items: center;
-gap: 8px;
-padding: 5px 7px;
-border: 1px solid #d8e3f0;
-border-radius: 4px;
-background: #f7faff;
-opacity: 0.55;
-}
-  
-.ach-item.unlocked {
-opacity: 1;
-background: linear-gradient(180deg, #ffffff 0%, #ebf5ff 100%);
-border-color: #8ab8ed;
-}
-  
-.ach-badge {
-font-size: 16px;
-width: 24px;
-text-align: center;
-}
-  
-.lb-row {
-display: flex;
-justify-content: space-between;
-padding: 5px 8px;
-border-bottom: 1px solid #eef2f7;
-font-size: 12px;
-}
-  
-.lb-row:nth-child(odd) { background: #f8fbff; }
-.xp-action-btn {
-min-width: 86px;
-padding: 5px 14px;
-font-family: 'Tahoma', sans-serif;
-font-size: 12px;
-color: #000;
-background: linear-gradient(180deg, #ffffff 0%, #ece9d8 85%, #d6d2c2 100%);
-border: 1px solid #003c74;
-border-radius: 3px;
-box-shadow: inset 0 1px 0 #fff;
-cursor: pointer;
-}
-  
-.xp-action-btn:hover {
-box-shadow: inset 0 0 0 1px #f8b334;
-}
-  
-.xp-error-row {
-display: flex;
-align-items: flex-start;
-gap: 12px;
-margin-bottom: 12px;
-}
-  
-.xp-error-icon {
-width: 34px;
-height: 34px;
-border-radius: 50%;
-background: radial-gradient(circle at 35% 30%, #ff7b7b, #d80000 70%, #990000);
-border: 2px solid #fff;
-box-shadow: 0 2px 5px rgba(0,0,0,0.35);
-color: #fff;
-font-weight: bold;
-font-size: 20px;
-display: flex;
-align-items: center;
-justify-content: center;
-flex-shrink: 0;
-}
-  
-.xp-input {
-width: 100%;
-padding: 5px 7px;
-border: 1px solid #7f9db9;
-background: #fff;
-font-family: 'Tahoma', sans-serif;
-font-size: 12px;
-margin-top: 6px;
-}
-  
-@media (max-width: 600px) {
-.xp-body {
-flex-direction: column-reverse;
-padding: 6px;
-gap: 6px;
-}
-  
-.side-panel {
-width: 100%;
-flex-direction: row;
-flex-wrap: wrap;
-align-items: center;
-padding: 5px 6px;
-gap: 5px;
-}
-  
-.stat-group {
-flex-direction: row;
-flex: 1;
-gap: 4px;
-}
-  
-.xp-card {
-padding: 3px 6px;
-flex: 1;
-min-width: 58px;
-}
-  
-.card-val {
-font-size: 12px;
-}
-  
-.joker-card {
-padding: 3px 6px;
-min-width: 95px;
-}
-  
-.icon-grid {
-display: flex;
-gap: 4px;
-}
-  
-.xp-icon-btn {
-width: 30px;
-height: 28px;
-font-size: 14px;
-}
-  
-.aquarium-caption {
-max-width: 260px;
-font-size: 10px;
-}
-  
-}
+    padding: 12px;
+  }
+
+  .xp-modal-backdrop.active {
+    display: flex;
+  }
+
+  .xp-dialog {
+    background: #ece9d8;
+    border: 3px solid #0054e3;
+    border-radius: 8px 8px 4px 4px;
+    width: 100%;
+    max-width: 390px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.38);
+    overflow: hidden;
+    animation: popIn 0.15s ease-out;
+  }
+
+  @keyframes popIn {
+    from { transform: scale(0.94); opacity: 0.5; }
+    to { transform: scale(1); opacity: 1; }
+  }
+
+  .xp-dialog-body {
+    padding: 14px;
+    color: #222;
+    font-size: 12px;
+  }
+
+  .xp-scroll-list {
+    max-height: 290px;
+    overflow-y: auto;
+    background: #fff;
+    border: 1px solid #7f9db9;
+    padding: 6px;
+    margin: 8px 0 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .ach-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 7px;
+    border: 1px solid #d8e3f0;
+    border-radius: 4px;
+    background: #f7faff;
+    opacity: 0.55;
+  }
+
+  .ach-item.unlocked {
+    opacity: 1;
+    background: linear-gradient(180deg, #ffffff 0%, #ebf5ff 100%);
+    border-color: #8ab8ed;
+  }
+
+  .ach-badge {
+    font-size: 16px;
+    width: 24px;
+    text-align: center;
+  }
+
+  .lb-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 8px;
+    border-bottom: 1px solid #eef2f7;
+    font-size: 12px;
+  }
+
+  .lb-row:nth-child(odd) { background: #f8fbff; }
+
+  .xp-action-btn {
+    min-width: 86px;
+    padding: 5px 14px;
+    font-family: 'Tahoma', sans-serif;
+    font-size: 12px;
+    color: #000;
+    background: linear-gradient(180deg, #ffffff 0%, #ece9d8 85%, #d6d2c2 100%);
+    border: 1px solid #003c74;
+    border-radius: 3px;
+    box-shadow: inset 0 1px 0 #fff;
+    cursor: pointer;
+  }
+
+  .xp-action-btn:hover {
+    box-shadow: inset 0 0 0 1px #f8b334;
+  }
+
+  .xp-error-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .xp-error-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #ff7b7b, #d80000 70%, #990000);
+    border: 2px solid #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.35);
+    color: #fff;
+    font-weight: bold;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .xp-input {
+    width: 100%;
+    padding: 5px 7px;
+    border: 1px solid #7f9db9;
+    background: #fff;
+    font-family: 'Tahoma', sans-serif;
+    font-size: 12px;
+    margin-top: 6px;
+  }
+
+  @media (max-width: 600px) {
+    .xp-body {
+      flex-direction: column-reverse;
+      padding: 6px;
+      gap: 6px;
+    }
+
+    .side-panel {
+      width: 100%;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      padding: 5px 6px;
+      gap: 5px;
+    }
+
+    .stat-group {
+      flex-direction: row;
+      flex: 1;
+      gap: 4px;
+    }
+
+    .xp-card {
+      padding: 3px 6px;
+      flex: 1;
+      min-width: 58px;
+    }
+
+    .card-val {
+      font-size: 12px;
+    }
+
+    .joker-card {
+      padding: 3px 6px;
+      min-width: 95px;
+    }
+
+    .icon-grid {
+      display: flex;
+      gap: 4px;
+    }
+
+    .xp-icon-btn {
+      width: 30px;
+      height: 28px;
+      font-size: 14px;
+    }
+
+    .aquarium-caption {
+      max-width: 260px;
+      font-size: 10px;
+    }
+  }
 </style>
+<base target="_blank">
 </head>
 <body>
 
@@ -737,9 +738,9 @@ font-size: 10px;
       </div>
     </div>
   </div>
-</div> 
-  <script>
-(() => {
+</div>
+
+<script>(() => {
   const bgLandscape = document.getElementById('bgLandscape');
   for (let i = 0; i < 14; i++) {
     const b = document.createElement('div');
@@ -856,16 +857,16 @@ font-size: 10px;
   }
 
   const BUBBLE_TYPES = [
-    { r: 15,  color: new Array(135, 195, 245), pts: 10 },
-    { r: 21,  color: new Array(130, 215, 200), pts: 25 },
-    { r: 28,  color: new Array(175, 160, 235), pts: 50 },
-    { r: 35,  color: new Array(230, 155, 185), pts: 100 },
-    { r: 43,  color: new Array(240, 180, 145), pts: 200 },
-    { r: 52,  color: new Array(150, 205, 165), pts: 400 },
-    { r: 62,  color: new Array(140, 175, 235), pts: 800 },
-    { r: 73,  color: new Array(215, 150, 210), pts: 1500 },
-    { r: 85,  color: new Array(135, 210, 225), pts: 3000 },
-    { r: 98,  color: new Array(235, 200, 130), pts: 6000 }
+    { r: 15,  color: [135, 195, 245], pts: 10 },
+    { r: 21,  color: [130, 215, 200], pts: 25 },
+    { r: 28,  color: [175, 160, 235], pts: 50 },
+    { r: 35,  color: [230, 155, 185], pts: 100 },
+    { r: 43,  color: [240, 180, 145], pts: 200 },
+    { r: 52,  color: [150, 205, 165], pts: 400 },
+    { r: 62,  color: [140, 175, 235], pts: 800 },
+    { r: 73,  color: [215, 150, 210], pts: 1500 },
+    { r: 85,  color: [135, 210, 225], pts: 3000 },
+    { r: 98,  color: [235, 200, 130], pts: 6000 }
   ];
 
   const ACHIEVEMENTS = [
@@ -966,37 +967,15 @@ font-size: 10px;
     const container = document.getElementById('toastContainer');
     const toast = document.createElement('div');
     toast.className = 'ach-toast';
-      function playXpError() {
-    if (!soundEnabled) return;
-    initAudio();
-    const now = audioCtx.currentTime;
-    const errNotes =;
-    errNotes.forEach((freq, idx) => {
-      const osc = audioCtx.createOscillator();
-      const gain = audioCtx.createGain();
-      osc.type = 'sawtooth';
-      osc.frequency.setValueAtTime(freq, now + idx * 0.06);
-      gain.gain.setValueAtTime(0.14, now + idx * 0.06);
-      gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.06 + 0.28);
-      osc.connect(gain);
-      gain.connect(audioCtx.destination);
-      osc.start(now + idx * 0.06);
-      osc.stop(now + idx * 0.06 + 0.3);
-    });
+    toast.innerHTML = '<div class="ach-toast-title">🎖️ ' + ach.title + '</div>' +
+                      '<div class="ach-toast-desc">' + ach.desc + '</div>';
+    container.appendChild(toast);
+    requestAnimationFrame(() => toast.classList.add('show'));
+    setTimeout(() => {
+      toast.classList.remove('show');
+      setTimeout(() => toast.remove(), 500);
+    }, 3200);
   }
-
-  const BUBBLE_TYPES = [135, 195, 245], [130, 215, 200], [175, 160, 235], [230, 155, 185], [240, 180, 145], [150, 205, 165], [130, 165, 235], [210, 140, 185], [135, 215, 210], [235, 200, 125]
-    { r: 15,  color:, pts: 10 },
-    { r: 21,  color:, pts: 25 },
-    { r: 28,  color:, pts: 50 },
-    { r: 35,  color:, pts: 100 },
-    { r: 43,  color:, pts: 200 },
-    { r: 52,  color:, pts: 400 },
-    { r: 62,  color:, pts: 800 },
-    { r: 73,  color:, pts: 1500 },
-    { r: 85,  color:, pts: 3000 },
-    { r: 98,  color:, pts: 6000 }
-  ];
 
   function checkAchievements() {
     stats.score = score;
@@ -1151,6 +1130,7 @@ font-size: 10px;
     ctx.stroke();
     ctx.restore();
   }
+
   function updatePhysics() {
     if (paused || gameOver) return;
 
@@ -1502,34 +1482,38 @@ font-size: 10px;
   document.getElementById('btnPause').addEventListener('click', () => {
     if (gameOver) return;
     paused = true;
-document.getElementById('modalPause').classList.add('active');
-});
-document.getElementById('resumeBtn').addEventListener('click', closeModals);
-document.getElementById('resumeCrossBtn').addEventListener('click', closeModals);
-document.getElementById('btnRestart').addEventListener('click', restartGame);
-document.getElementById('topRestartBtn').addEventListener('click', restartGame);
-document.getElementById('minBtn').addEventListener('click', () => {
-if (!gameOver) {
-paused = true;
-document.getElementById('modalPause').classList.add('active');
-}
-});
-document.getElementById('saveScoreBtn').addEventListener('click', () => {
-const rawName = document.getElementById('playerNameInput').value.trim();
-const name = rawName || 'Аноним_XP';
-localStorage.setItem('bubble_last_name', rawName);
-leaderboard.push({
-name: name.replace(/[<>&]/g, ''),
-score: score,
-time: document.getElementById('timeVal').textContent
-});
-leaderboard.sort((a, b) => b.score - a.score);
-persist();
-restartGame();
-});
-document.getElementById('skipSaveBtn').addEventListener('click', restartGame);
-document.getElementById('goCloseBtn').addEventListener('click', restartGame);
-updateNextPreview();
-updateHUD();
-requestAnimationFrame(gameLoop);
+    document.getElementById('modalPause').classList.add('active');
+  });
+
+  document.getElementById('resumeBtn').addEventListener('click', closeModals);
+  document.getElementById('resumeCrossBtn').addEventListener('click', closeModals);
+  document.getElementById('btnRestart').addEventListener('click', restartGame);
+  document.getElementById('topRestartBtn').addEventListener('click', restartGame);
+  document.getElementById('minBtn').addEventListener('click', () => {
+    if (!gameOver) {
+      paused = true;
+      document.getElementById('modalPause').classList.add('active');
+    }
+  });
+  document.getElementById('saveScoreBtn').addEventListener('click', () => {
+    const rawName = document.getElementById('playerNameInput').value.trim();
+    const name = rawName || 'Аноним_XP';
+    localStorage.setItem('bubble_last_name', rawName);
+    leaderboard.push({
+      name: name.replace(/[<>&]/g, ''),
+      score: score,
+      time: document.getElementById('timeVal').textContent
+    });
+    leaderboard.sort((a, b) => b.score - a.score);
+    persist();
+    restartGame();
+  });
+  document.getElementById('skipSaveBtn').addEventListener('click', restartGame);
+  document.getElementById('goCloseBtn').addEventListener('click', restartGame);
+  updateNextPreview();
+  updateHUD();
+  requestAnimationFrame(gameLoop);
 })();
+</script>
+</body>
+          </html>
